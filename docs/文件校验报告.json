@@ -1,46 +1,72 @@
 {
-  "status": "PASS_FILE_AND_TEMPLATE_CHECKS",
-  "carModelType": 32,
-  "skinTemplateKey": 103,
-  "customSkinName": "ferrari296_cinnamoroll_cloudparade36_v111",
-  "texture_size": [
-    4096,
-    4096
-  ],
-  "PSD": {
-    "size": [
-      4096,
-      4096
-    ],
-    "layers": 10,
-    "hidden_uv_reference": true,
-    "merged_preview_pixel_difference": 0,
-    "visible_layer_pixel_difference": 0
+  "车型": "Ferrari 296 GT3 (2023)",
+  "版本": "1.23",
+  "游戏内实测": false,
+  "基底和选定成品": {
+    "基底_C双追针_MOTUL": {
+      "游戏标识": "f296_cp36_c_base_v123",
+      "CRC与成员校验": true,
+      "分层PSD两组重组对应游戏贴图": true,
+      "PNG尺寸": [
+        4096,
+        4096
+      ],
+      "安装包SHA256": "acbb8de7a6eade1bbc76cadac540ddce6119e71fa8033abb88bd46628a7b3537",
+      "PSDSHA256": "674a091f875f6e55b46958f76f0b269d10b787c561f4258135dfa14287d4d179",
+      "可见图层": 16,
+      "与4K样稿比较": {
+        "最大通道误差": 0,
+        "平均通道误差": 0.0
+      }
+    },
+    "01_云景相纸_后窗加宽": {
+      "游戏标识": "f296_cp36_instax_wide_v123",
+      "CRC与成员校验": true,
+      "分层PSD两组重组对应游戏贴图": true,
+      "PNG尺寸": [
+        4096,
+        4096
+      ],
+      "安装包SHA256": "f9fa0423b0bf100054d8a66bf3f36d7b3e4918d4be64f318a442af195a57d874",
+      "PSDSHA256": "bf68a6038cde9c801036afb7d52fe559ce7a99f8e75d1880532545a1cf61f5b2",
+      "可见图层": 19,
+      "与4K样稿比较": {
+        "最大通道误差": 1,
+        "平均通道误差": 0.000114
+      }
+    },
+    "02_珍宝珠_草莓糖旋": {
+      "游戏标识": "f296_cp36_chupa_strawberry_v123",
+      "CRC与成员校验": true,
+      "分层PSD两组重组对应游戏贴图": true,
+      "PNG尺寸": [
+        4096,
+        4096
+      ],
+      "安装包SHA256": "f2455dced083f5f8d9752b5224a4a03a08bdf628a0ae7cb3703055075aab9630",
+      "PSDSHA256": "d92eca926aa7e5c364079eb91f0fdd34ea3b76e25c8c0ac3f3037fa0ac8cea3f",
+      "可见图层": 17,
+      "与4K样稿比较": {
+        "最大通道误差": 0,
+        "平均通道误差": 0.0
+      }
+    }
   },
-  "protected_files_verified": 479,
-  "protected_files_changed": [],
-  "install_zip_sha256": "1013390ae908ee6998a43eff30c1cf42074c584caa5f5702b7d57bd9d7ff2f44",
-  "install_zip_crc": "PASS",
-  "game_files": {
-    "安装说明.txt": "cb40a28617b95fd5594d05ed70c624dcb2b686d669ca998f5e66687cf1d9b105",
-    "Customs/Cars/ferrari296_cinnamoroll_cloudparade36_v111.json": "316b22afe773c3fc1e4f4c6bb7233ee5e0141eb9c2ba317d7abbb9b062a54e4a",
-    "Customs/Liveries/ferrari296_cinnamoroll_cloudparade36_v111/decals.json": "ea01fe666a03bf550a7058c5668f51c4311a2e30b674b63a530929718d39cfe3",
-    "Customs/Liveries/ferrari296_cinnamoroll_cloudparade36_v111/decals.png": "ba05a0f7f38d21032aa32b44e739b9e84398000653f2eae628f3bdae81c13a48",
-    "Customs/Liveries/ferrari296_cinnamoroll_cloudparade36_v111/sponsors.json": "ea01fe666a03bf550a7058c5668f51c4311a2e30b674b63a530929718d39cfe3",
-    "Customs/Liveries/ferrari296_cinnamoroll_cloudparade36_v111/sponsors.png": "9511a22f75360eab0bda10888422b7ff8c6ac825fa270c63f885e8f56afea0b5"
+  "原审样尺寸复现差异像素": {
+    "base": 0,
+    "instant": 0,
+    "candy": 0
   },
-  "preview_type": "3D paint-template rendering; simplified auxiliary tires and glass; not in-game screenshots",
-  "version": "v1.12",
-  "replaces": "v1.11",
-  "front_Pirelli_same_car_reference_exact": true,
-  "front_Pirelli_on_painted_UV_fraction": 1.0,
-  "rear_art_wordmark_removed": true,
-  "rear_deck_art_wordmark_removed": true,
-  "wing_art_wordmark_unchanged": true,
-  "side_layout_matches_v1_11": true,
-  "source_zip": {
-    "sha256": "12dc794dd2c19888c3d3b2b20ad00e436bd3a8fe7b0442667bb5746f1013679f",
-    "files": 55,
-    "crc": "PASS"
+  "原生4K缩回审样分辨率的RGB平均误差": {
+    "base": 0.202,
+    "instant": 0.3328,
+    "candy": 0.3098
+  },
+  "游戏内实测说明": "ACC 已识别两款成品的车队配置。首次载入 instax 版时，游戏读取了 4096 × 4096 的车身贴图，随后显卡驱动超时，游戏渲染线程停止响应。两款均未完成整车显示验证；C 基底仅完成文件校验。",
+  "源文件包": {
+    "sha256": "76efd4cf07a6adc671ac33a8b1ab95116753cdcac726fc7cd8bae87ce81e1576",
+    "PSD": 3,
+    "贴花母稿": 10,
+    "ZIP成员及CRC": "通过"
   }
 }

@@ -1,27 +1,17 @@
-# acc_skin_296gt3_cinnamoroll
+# Ferrari 296 GT3 · 玉桂狗 Cloud Parade 36
 
-《神力科莎：竞速》（Assetto Corsa Competizione，ACC）Ferrari 296 GT3 (2023) 玉桂狗涂装。
+《神力科莎：竞速》（ACC）Ferrari 296 GT3 (2023) 自定义涂装，车号 **36**。v1.23 收录两款可独立安装的广告涂装，并单独提供它们共用的 C 基底。
 
-**当前版本：v1.12 · Cloud Parade 36 · 36号**
+![上为 instax 云景相纸，下为珍宝珠草莓糖旋](previews/v1.23/Comparison.jpg)
 
-![本版预览](previews/本次修改预览.jpg)
+| 版本 | 设计 | 下载与预览 |
+| --- | --- | --- |
+| 01 instax 云景相纸 | 落日条带从车门延伸到两侧后肩，在后风挡边缘收束。 | [安装包](https://github.com/charwxxxmy/acc_skin_296gt3_cinnamoroll/releases/download/v1.23/Ferrari296_CloudParade36_v1.23_Instax.zip) · [多角度预览](previews/v1.23/Instax.jpg) |
+| 02 珍宝珠草莓糖旋 | 圆糖位于前轮后方，草莓红与奶油黄的旋纹绕过前轮拱、连到前脸。 | [安装包](https://github.com/charwxxxmy/acc_skin_296gt3_cinnamoroll/releases/download/v1.23/Ferrari296_CloudParade36_v1.23_ChupaChups.zip) · [多角度预览](previews/v1.23/ChupaChups.jpg) |
+| C 基底 | 侧裙保留双追针和 RICHARD MILLE 字样，两侧后轮上方使用红色 MOTUL。 | [安装包](https://github.com/charwxxxmy/acc_skin_296gt3_cinnamoroll/releases/download/v1.23/Ferrari296_CloudParade36_v1.23_Base.zip) · [多角度预览](previews/v1.23/Base.jpg) |
 
-## 下载
+[下载分层 PSD 和贴花母稿](https://github.com/charwxxxmy/acc_skin_296gt3_cinnamoroll/releases/download/v1.23/Ferrari296_CloudParade36_v1.23_Sources.zip) · [安装与选车](docs/安装说明.md) · [v1.23 发布页](https://github.com/charwxxxmy/acc_skin_296gt3_cinnamoroll/releases/tag/v1.23) · [历史更新](CHANGELOG.md) · [SHA-256 校验值](SHA256SUMS.txt)
 
-- [ACC安装包](packages/v1.12/Ferrari_296_GT3_Cinnamoroll_CloudParade36_v1_12.zip)
-- [编辑源文件包](packages/v1.12/Ferrari_296_GT3_CloudParade36_v1_12_编辑源文件.zip)：4096×4096、10层PSD、PNG、SVG及素材。
-- [GitHub发行与版本下载](https://github.com/charwxxxmy/acc_skin_296gt3_cinnamoroll/releases)
-- [安装方法](docs/安装说明.md) · [更新记录](CHANGELOG.md) · [本版说明](docs/本版更新.md) · [文件校验值](SHA256SUMS.txt)
+**实测进度**　ACC 已识别两款成品的车队配置。首次载入 instax 版时，游戏读取了 4096 × 4096 的车身贴图，随后显卡驱动超时，游戏渲染线程停止响应。两款均未完成整车显示验证；C 基底仅完成文件校验。 上图为安装包贴图在车型模板上的渲染。
 
-## 本版变化
-
-- 参考Hello Kitty同车型文件，在前保险杠左右灯下各增加一枚倍耐力；保留参考文件的296 UV位置和方向。
-- 删除车尾和后机盖上与尾翼重复的Cinnamoroll长艺术字，没有添加替换文字。
-- 尾翼艺术字、车尾角色、云团及车队网址保留。
-- 沿用v1.11的侧面36＋倍耐力组合及CINNAMOROLL短横幅。
-- 新增独立前脸标志层，源文件为10层PSD。
-- 包和游戏显示名更新为v1.12；安装目录沿用v111，直接覆盖游戏内v1.11。
-
-预览为车辆模板曲面渲染。侧面白底FANATEC号码板由游戏叠加；车身上沿短横幅与玻璃上的Ferrari横幅分属不同区域。
-
-前脸位置参考本地Hello Kitty同车型文件；原始压缩包与R8素材保留在本地。角色、商标及第三方图形的权利归各自权利人所有。
+角色、商标及第三方图形的权利归各自权利人所有。
